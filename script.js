@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   setupEventFilters();
+  setupScheduleFilters();
   setupRegistrationForm();
 });
 
@@ -32,6 +33,34 @@ function setupEventFilters() {
   }
 }
 
+function setupScheduleFilters() {
+  var dayButtons = document.querySelectorAll(".day-filter-btn");
+  var scheduleRows = document.querySelectorAll(".schedule-row");
+
+  if (dayButtons.length === 0 || scheduleRows.length === 0) {
+    return;
+  }
+
+  for (var i = 0; i < dayButtons.length; i++) {
+    dayButtons[i].addEventListener("click", function () {
+      var selectedDay = this.getAttribute("data-day");
+
+      for (var j = 0; j < dayButtons.length; j++) {
+        dayButtons[j].classList.remove("active");
+      }
+      this.classList.add("active");
+
+      for (var k = 0; k < scheduleRows.length; k++) {
+        var rowDay = scheduleRows[k].getAttribute("data-day");
+        if (selectedDay === "all" || rowDay === selectedDay) {
+          scheduleRows[k].classList.remove("hidden");
+        } else {
+          scheduleRows[k].classList.add("hidden");
+        }
+      }
+    });
+  }
+}
 
 function showFieldError(inputEl, errorEl, message) {
   if (inputEl) {
