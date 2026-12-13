@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | CampusFest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">CF</span>
+          <span>CampusFest</span>
+        </a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="events.html" data-nav="events" class="active">Events</a></li>
+          <li><a href="index.html#schedule" data-nav="schedule">Schedule</a></li>
+          <li><a href="gallery.html" data-nav="gallery">Gallery</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          <li><a href="register.html" class="nav-cta">Register Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Explore CampusFest 2026 Events</h1>
+        <p>Browse all 8 competitions across Technical, Cultural, Creative, and Fun categories for December 25 - 27, 2026
+          at ABES Engineering College, Ghaziabad.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter events by category">
+          <button type="button" class="filter-btn event-filter-btn active" data-filter="all">All Events</button>
+          <button type="button" class="filter-btn event-filter-btn" data-filter="technical">Technical</button>
+          <button type="button" class="filter-btn event-filter-btn" data-filter="cultural">Cultural</button>
+          <button type="button" class="filter-btn event-filter-btn" data-filter="creative">Creative</button>
+          <button type="button" class="filter-btn event-filter-btn" data-filter="fun">Fun</button>
+        </div>
+
+        <div class="events-grid">
+          <article class="event-card" data-category="technical">
+            <img class="event-thumb" src="assets/images/event-hackathon.jpg"
+              alt="Students collaborating around laptops at CodeSprint Hackathon">
+            <div class="event-body">
+              <span class="event-category">Technical</span>
+              <h3>CodeSprint Hackathon</h3>
+              <p class="event-desc">Build a practical web or mobile prototype in 8 hours with your team of 2 to 4
+                students and pitch it to campus mentors.</p>
+              <div class="event-details">
+                <span><strong>Date &amp; Time:</strong> Dec 25, 10:00 AM - 6:00 PM</span>
+                <span><strong>Venue:</strong> Computer Lab Block B</span>
+              </div>
+              <a href="register.html?event=CodeSprint%20Hackathon" class="btn btn-primary btn-small">Register for
+                Event</a>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="technical">
+            <img class="event-thumb" src="assets/images/event-quiz.jpg"
+              alt="Teams competing with buzzers at Tech Quiz Bowl">
+            <div class="event-body">
+              <span class="event-category">Technical</span>
+              <h3>Tech Quiz Bowl</h3>
+              <p class="event-desc">Test your knowledge of programming, tech history, startups, and science trivia in
+                fast-paced buzzer rounds.</p>
+              <div class="event-details">
+                <span><strong>Date &amp; Time:</strong> Dec 26, 11:00 AM - 1:30 PM</span>
+                <span><strong>Venue:</strong> Seminar Hall 1</span>
+              </div>
+              <a href="register.html?event=Tech%20Quiz%20Bowl" class="btn btn-primary btn-small">Register for Event</a>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="cultural">
+            <img class="event-thumb" src="assets/images/event-music.jpg"
+              alt="Student rock band performing on outdoor festival stage">
+            <div class="event-body">
+              <span class="event-category">Cultural</span>
+              <h3>Battle of Bands</h3>
+              <p class="event-desc">Bring your band on stage for a 15-minute live set of original tracks or high-energy
+                covers under the night lights.</p>
+              <div class="event-details">
+                <span><strong>Date &amp; Time:</strong> Dec 25, 6:00 PM - 9:30 PM</span>
+                <span><strong>Venue:</strong> Main Open Stage</span>
+              </div>
+              <a href="register.html?event=Battle%20of%20Bands" class="btn btn-primary btn-small">Register for Event</a>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="cultural">
+            <img class="event-thumb" src="assets/images/event-dance.jpg"
+              alt="College dance team performing choreography on stage">
+            <div class="event-body">
+              <span class="event-category">Cultural</span>
+              <h3>Groove Crew Dance Off</h3>
+              <p class="event-desc">Synchronized hip-hop, contemporary, and fusion group routines judged on
+                choreography, energy, and stage presence.</p>
+              <div class="event-details">
+                <span><strong>Date &amp; Time:</strong> Dec 26, 5:30 PM - 8:30 PM</span>
+                <span><strong>Venue:</strong> Central Auditorium</span>
+              </div>
+              <a href="register.html?event=Groove%20Crew%20Dance%20Off" class="btn btn-primary btn-small">Register for
+                Event</a>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="creative">
+            <img class="event-thumb" src="assets/images/event-art.jpg"
+              alt="Students painting colorful posters outdoors">
+            <div class="event-body">
+              <span class="event-category">Creative</span>
+              <h3>Canvas Splash</h3>
+              <p class="event-desc">An outdoor painting and poster design contest where participants turn blank canvases
+                into vibrant festival artwork.</p>
+              <div class="event-details">
+                <span><strong>Date &amp; Time:</strong> Dec 26, 10:00 AM - 1:00 PM</span>
+                <span><strong>Venue:</strong> Courtyard Lawn</span>
+              </div>
+              <a href="register.html?event=Canvas%20Splash" class="btn btn-primary btn-small">Register for Event</a>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="creative">
+            <img class="event-thumb" src="assets/images/event-photo.jpg"
+              alt="Student photographer holding DSLR camera on campus">
+            <div class="event-body">
+              <span class="event-category">Creative</span>
+              <h3>ShutterBug Photo Walk</h3>
+              <p class="event-desc">Capture candid festival moments and campus architecture on DSLR or smartphone and
+                submit your top three shots.</p>
+              <div class="event-details">
+                <span><strong>Date &amp; Time:</strong> Dec 27, 9:30 AM - 12:30 PM</span>
+                <span><strong>Venue:</strong> Campus Clock Tower</span>
+              </div>
+              <a href="register.html?event=ShutterBug%20Photo%20Walk" class="btn btn-primary btn-small">Register for
+                Event</a>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="fun">
+            <img class="event-thumb" src="assets/images/event-gaming.jpg"
+              alt="Students competing in esports tournament">
+            <div class="event-body">
+              <span class="event-category">Fun</span>
+              <h3>Campus Esports Arena</h3>
+              <p class="event-desc">Knockout PC and console gaming brackets featuring Valorant and Rocket League
+                showdowns for campus bragging rights.</p>
+              <div class="event-details">
+                <span><strong>Date &amp; Time:</strong> Dec 27, 1:00 PM - 5:00 PM</span>
+                <span><strong>Venue:</strong> Student Activity Center</span>
+              </div>
+              <a href="register.html?event=Campus%20Esports%20Arena" class="btn btn-primary btn-small">Register for
+                Event</a>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="fun">
+            <img class="event-thumb" src="assets/images/event-treasure.jpg"
+              alt="Students running across campus with treasure hunt clues">
+            <div class="event-body">
+              <span class="event-category">Fun</span>
+              <h3>Campus Treasure Hunt</h3>
+              <p class="event-desc">Crack campus riddles, follow map checkpoints, and race against other teams to locate
+                the hidden CampusFest trophy.</p>
+              <div class="event-details">
+                <span><strong>Date &amp; Time:</strong> Dec 27, 3:00 PM - 5:30 PM</span>
+                <span><strong>Venue:</strong> Main Quad</span>
+              </div>
+              <a href="register.html?event=Campus%20Treasure%20Hunt" class="btn btn-primary btn-small">Register for
+                Event</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CampusFest 2026</h3>
+          <p>The annual student-led festival of ABES Engineering College, Ghaziabad celebrating innovation, music, art,
+            and campus culture (December 25 - 27, 2026).</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label=" Instagram link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label=" YouTube link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+                </path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label=" X link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M4 4l16 16"></path>
+                <path d="M20 4L4 20"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="index.html#schedule">Schedule</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Festival Helpdesk</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Organisers</a></li>
+            <li>Email: <a href="mailto:abes.campusfest@gmail.com">abes.campusfest@gmail.com</a></li>
+            <li>ABES Engineering College, Ghaziabad</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CampusFest Student Committee • ABES Engineering College, Ghaziabad</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
