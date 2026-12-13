@@ -2,7 +2,9 @@
 
 <h1>CampusFest 2026</h1>
 
-<p><strong>Responsive College Event Portal for ABES Engineering College, Ghaziabad</strong></p>
+<p><strong>Responsive College Event Portal &mdash; ABES Engineering College, Ghaziabad</strong></p>
+
+<p>December 25&ndash;27, 2026 &middot; HTML5, CSS3 &amp; Vanilla JavaScript</p>
 
 <p>
   <a href="https://ananya-ag286.github.io/CampusFest/">
@@ -15,21 +17,23 @@
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
   </a>
   <a href="#technology-stack">
-    <img src="https://img.shields.io/badge/JavaScript-Vanilla-121735?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="Vanilla JavaScript">
+    <img src="https://img.shields.io/badge/JavaScript-Vanilla-1e2749?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="Vanilla JavaScript">
   </a>
   <a href="#github-pages-deployment">
-    <img src="https://img.shields.io/badge/Hosted_on-GitHub_Pages-121735?style=flat-square&logo=github" alt="Hosted on GitHub Pages">
+    <img src="https://img.shields.io/badge/Hosted_on-GitHub_Pages-1e2749?style=flat-square&logo=github" alt="Hosted on GitHub Pages">
   </a>
 </p>
 
 <p>
-  <a href="https://ananya-ag286.github.io/CampusFest/">Live Website</a> &middot;
-  <a href="https://github.com/ananya-ag286/CampusFest">Repository</a> &middot;
-  <a href="DOCUMENTATION.md">Project Documentation</a> &middot;
-  <a href="#getting-started">Getting Started</a>
+  <a href="https://ananya-ag286.github.io/CampusFest/"><strong>Live Website</strong></a> &middot;
+  <a href="https://github.com/ananya-ag286/CampusFest"><strong>Repository</strong></a> &middot;
+  <a href="DOCUMENTATION.md"><strong>Documentation</strong></a> &middot;
+  <a href="#getting-started"><strong>Getting Started</strong></a>
 </p>
 
-<img src="assets/images/hero-fest.jpg" alt="CampusFest 2026 outdoor festival stage preview" width="760">
+<br>
+
+<img src="assets/images/hero-fest.jpg" alt="CampusFest 2026 outdoor festival stage preview" width="780">
 
 </div>
 
@@ -71,9 +75,11 @@ Built entirely with semantic **HTML5**, **CSS3**, and **Vanilla JavaScript** wit
 
 The portal uses dedicated illustrative visuals stored in `assets/images/` across its event cards, homepage hero, and preview gallery. You can explore the full rendered pages on the [Live Website](https://ananya-ag286.github.io/CampusFest/).
 
-| Technical (`CodeSprint Hackathon`) | Cultural (`Battle of Bands`) | Creative (`Canvas Splash`) | Fun (`Campus Esports Arena`) |
-| :---: | :---: | :---: | :---: |
-| <img src="assets/images/event-hackathon.jpg" alt="CodeSprint Hackathon preview" width="190"> | <img src="assets/images/event-music.jpg" alt="Battle of Bands preview" width="190"> | <img src="assets/images/event-art.jpg" alt="Canvas Splash preview" width="190"> | <img src="assets/images/event-gaming.jpg" alt="Campus Esports Arena preview" width="190"> |
+| Technical &mdash; `CodeSprint Hackathon` | Cultural &mdash; `Battle of Bands` |
+| :---: | :---: |
+| <img src="assets/images/event-hackathon.jpg" alt="CodeSprint Hackathon preview" width="380"> | <img src="assets/images/event-music.jpg" alt="Battle of Bands preview" width="380"> |
+| **Creative &mdash; `Canvas Splash`** | **Fun &mdash; `Campus Esports Arena`** |
+| <img src="assets/images/event-art.jpg" alt="Canvas Splash preview" width="380"> | <img src="assets/images/event-gaming.jpg" alt="Campus Esports Arena preview" width="380"> |
 
 ---
 
@@ -181,19 +187,8 @@ The contact form on `contact.html` is a **frontend demonstration**. JavaScript v
 
 ---
 
-## Learning Outcomes
-
-- Structuring a cohesive multi-page web portal using semantic HTML5
-- Building responsive layouts and reusable UI components with CSS3 Flexbox, CSS Grid, and media queries
-- Implementing interactive filtering, timers, modal controls, and navigation state using Vanilla JavaScript
-- Performing client-side form validation with clear per-field error messages
-- Persisting and managing structured browser data using `localStorage`
-- Managing project milestones with Git and deploying static websites on GitHub Pages
-
----
-
 ## Future Improvements
 
-- Connect registration and contact forms to a backend API and database for centralized event management
+- Integrate a backend API and database for centralized event registration and participant management
 - Add team member fields for multi-participant events such as `CodeSprint Hackathon` and `Battle of Bands`
-- Provide downloadable PDF rulebooks for individual competitions
+- Add email delivery support for the contact form and downloadable PDF rulebooks for individual competitions
