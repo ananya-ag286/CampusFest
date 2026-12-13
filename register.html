@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | CampusFest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">CF</span>
+          <span>CampusFest</span>
+        </a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="events.html" data-nav="events">Events</a></li>
+          <li><a href="index.html#schedule" data-nav="schedule">Schedule</a></li>
+          <li><a href="gallery.html" data-nav="gallery">Gallery</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          <li><a href="register.html" class="nav-cta">Register Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Event Registration</h1>
+        <p>Fill out your student details below to save your registration for CampusFest 2026 (December 25 - 27, 2026) at
+          ABES Engineering College, Ghaziabad.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col-layout">
+        <div class="card-box">
+          <h2>Participant Details</h2>
+          <p class="card-sub">All fields are required. Your entry is saved locally in your browser.</p>
+
+          <div id="register-success" class="form-alert form-alert-success" role="status"></div>
+
+          <form id="registration-form" novalidate>
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" name="fullName" placeholder="e.g. Aarav Sharma">
+              <span id="err-full-name" class="error-text"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="college-email">College Email</label>
+                <input type="email" id="college-email" name="collegeEmail" placeholder="e.g. aarav@college.edu">
+                <span id="err-college-email" class="error-text"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone-number">Phone Number</label>
+                <input type="tel" id="phone-number" name="phoneNumber" placeholder="e.g. 9876543210">
+                <span id="err-phone-number" class="error-text"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="college-name">College Name</label>
+              <input type="text" id="college-name" name="collegeName"
+                placeholder="e.g. ABES Engineering College, Ghaziabad">
+              <span id="err-college-name" class="error-text"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="department">Department</label>
+                <input type="text" id="department" name="department" placeholder="e.g. Computer Science">
+                <span id="err-department" class="error-text"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="year-of-study">Year of Study</label>
+                <select id="year-of-study" name="yearOfStudy">
+                  <option value="">Select Year</option>
+                  <option value="1st Year">1st Year</option>
+                  <option value="2nd Year">2nd Year</option>
+                  <option value="3rd Year">3rd Year</option>
+                  <option value="4th Year">4th Year</option>
+                  <option value="Postgraduate">Postgraduate</option>
+                </select>
+                <span id="err-year-of-study" class="error-text"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="event-select">Event Selection</label>
+              <select id="event-select" name="event">
+                <option value="">Choose an Event</option>
+                <option value="CodeSprint Hackathon">CodeSprint Hackathon (Technical)</option>
+                <option value="Tech Quiz Bowl">Tech Quiz Bowl (Technical)</option>
+                <option value="Battle of Bands">Battle of Bands (Cultural)</option>
+                <option value="Groove Crew Dance Off">Groove Crew Dance Off (Cultural)</option>
+                <option value="Canvas Splash">Canvas Splash (Creative)</option>
+                <option value="ShutterBug Photo Walk">ShutterBug Photo Walk (Creative)</option>
+                <option value="Campus Esports Arena">Campus Esports Arena (Fun)</option>
+                <option value="Campus Treasure Hunt">Campus Treasure Hunt (Fun)</option>
+              </select>
+              <span id="err-event-select" class="error-text"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Complete Registration</button>
+          </form>
+        </div>
+
+        <aside class="card-box">
+          <div class="saved-header-row">
+            <h2>Saved Registrations</h2>
+            <button id="clear-registrations" type="button" class="remove-btn">Clear All</button>
+          </div>
+          <p class="card-sub">Entries remain visible even after refreshing the page.</p>
+          <div id="saved-registrations" class="saved-list"></div>
+          <p class="storage-note">Note: Registrations are stored locally on your device using browser localStorage,
+            without sending data to an external server.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CampusFest 2026</h3>
+          <p>The annual student-led festival of ABES Engineering College, Ghaziabad celebrating innovation, music, art,
+            and campus culture (December 25 - 27, 2026).</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label=" Instagram link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label=" YouTube link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+                </path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label=" X link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M4 4l16 16"></path>
+                <path d="M20 4L4 20"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="index.html#schedule">Schedule</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Festival Helpdesk</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Organisers</a></li>
+            <li>Email: <a href="mailto:abes.campusfest@gmail.com">abes.campusfest@gmail.com</a></li>
+            <li>ABES Engineering College, Ghaziabad</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CampusFest Student Committee • ABES Engineering College, Ghaziabad</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
