@@ -974,6 +974,66 @@ a {
   transform: scale(1.06);
 }
 
+.team-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.team-member {
+  background-color: #f7f8fc;
+  border: 1px solid #e3e7f2;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.team-member h3 {
+  font-size: 1.06rem;
+  color: #121735;
+  margin-bottom: 3px;
+}
+
+.team-member p {
+  font-size: 0.9rem;
+  color: #545d75;
+}
+
+.contact-meta {
+  border-top: 1px solid #eaedf6;
+  padding-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.94rem;
+  color: #363f5d;
+}
+
+.contact-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid #d5dbe8;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #121735;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-pill:hover {
+  background-color: #121735;
+  color: #ffffff;
+  border-color: #121735;
+}
 
 .site-footer {
   background-color: #121735;

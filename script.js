@@ -1,9 +1,106 @@
 document.addEventListener("DOMContentLoaded", function () {
+  setupMobileMenu();
+  setupActiveNav();
   setupEventFilters();
   setupScheduleFilters();
   setupRegistrationForm();
   setupGalleryLightbox();
+  setupContactForm();
 });
+
+function setupActiveNav() {
+  var navLinks = document.querySelectorAll("#nav-links a[data-nav]");
+  if (navLinks.length === 0) {
+    return;
+  }
+
+  var path = window.location.pathname;
+  var pageName = path.substring(path.lastIndexOf("/") + 1).toLowerCase();
+  if (!pageName) {
+    pageName = "index.html";
+  }
+
+  function setActiveNav(navKey) {
+    for (var i = 0; i < navLinks.length; i++) {
+      if (navLinks[i].getAttribute("data-nav") === navKey) {
+        navLinks[i].classList.add("active");
+      } else {
+        navLinks[i].classList.remove("active");
+      }
+    }
+  }
+
+  function updateIndexActiveNav(preferHash) {
+    var scheduleSection = document.getElementById("schedule");
+    if (preferHash && window.location.hash === "#schedule") {
+      setActiveNav("schedule");
+      return;
+    }
+    if (scheduleSection) {
+      var rect = scheduleSection.getBoundingClientRect();
+      if (rect.top <= 180 && rect.bottom > 180) {
+        setActiveNav("schedule");
+        return;
+      }
+    }
+    setActiveNav("home");
+  }
+
+  if (pageName === "events.html") {
+    setActiveNav("events");
+  } else if (pageName === "gallery.html") {
+    setActiveNav("gallery");
+  } else if (pageName === "contact.html") {
+    setActiveNav("contact");
+  } else if (pageName === "register.html") {
+    setActiveNav("");
+  } else {
+    updateIndexActiveNav(true);
+
+    window.addEventListener("hashchange", function () {
+      updateIndexActiveNav(true);
+    });
+    window.addEventListener("scroll", function () {
+      updateIndexActiveNav(false);
+    });
+
+    var navList = document.getElementById("nav-links");
+    var menuButton = document.getElementById("menu-toggle");
+    var scheduleLink = document.querySelector('#nav-links a[data-nav="schedule"]');
+    var homeLink = document.querySelector('#nav-links a[data-nav="home"]');
+
+    if (scheduleLink) {
+      scheduleLink.addEventListener("click", function () {
+        setActiveNav("schedule");
+        if (navList && menuButton) {
+          navList.classList.remove("open");
+          menuButton.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+
+    if (homeLink) {
+      homeLink.addEventListener("click", function () {
+        setActiveNav("home");
+      });
+    }
+  }
+}
+
+function setupMobileMenu() {
+  var menuButton = document.getElementById("menu-toggle");
+  var navLinks = document.getElementById("nav-links");
+
+  if (!menuButton || !navLinks) {
+    return;
+  }
+
+  menuButton.addEventListener("click", function () {
+    var isOpen = navLinks.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+  });
+}
+
 
 function setupEventFilters() {
   var filterButtons = document.querySelectorAll(".event-filter-btn");
@@ -412,3 +509,70 @@ function setupGalleryLightbox() {
   });
 }
 
+function setupContactForm() {
+  var form = document.getElementById("contact-form");
+  if (!form) {
+    return;
+  }
+
+  var nameInput = document.getElementById("contact-name");
+  var emailInput = document.getElementById("contact-email");
+  var subjectInput = document.getElementById("contact-subject");
+  var messageInput = document.getElementById("contact-message");
+  var successBanner = document.getElementById("contact-success");
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    if (successBanner) {
+      successBanner.classList.remove("show");
+    }
+
+    var isValid = true;
+    var name = nameInput.value.trim();
+    var email = emailInput.value.trim();
+    var subject = subjectInput.value.trim();
+    var message = messageInput.value.trim();
+
+    var nameErr = document.getElementById("err-contact-name");
+    var emailErr = document.getElementById("err-contact-email");
+    var subjectErr = document.getElementById("err-contact-subject");
+    var messageErr = document.getElementById("err-contact-message");
+
+    clearFieldError(nameInput, nameErr);
+    clearFieldError(emailInput, emailErr);
+    clearFieldError(subjectInput, subjectErr);
+    clearFieldError(messageInput, messageErr);
+
+    if (name.length < 2) {
+      showFieldError(nameInput, nameErr, "Please enter your name.");
+      isValid = false;
+    }
+
+    if (!isValidEmail(email)) {
+      showFieldError(emailInput, emailErr, "Please enter a valid email address.");
+      isValid = false;
+    }
+
+    if (subject.length < 3) {
+      showFieldError(subjectInput, subjectErr, "Please enter a subject.");
+      isValid = false;
+    }
+
+    if (message.length < 10) {
+      showFieldError(messageInput, messageErr, "Please enter a message of at least 10 characters.");
+      isValid = false;
+    }
+
+    if (!isValid) {
+      return;
+    }
+
+    if (successBanner) {
+      successBanner.textContent = "Thank you, " + name + "! Your message has been received.";
+      successBanner.classList.add("show");
+    }
+
+    form.reset();
+  });
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | CampusFest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">CF</span>
+          <span>CampusFest</span>
+        </a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="events.html" data-nav="events">Events</a></li>
+          <li><a href="index.html#schedule" data-nav="schedule">Schedule</a></li>
+          <li><a href="gallery.html" data-nav="gallery">Gallery</a></li>
+          <li><a href="contact.html" data-nav="contact" class="active">Contact</a></li>
+          <li><a href="register.html" class="nav-cta">Register Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact the Organising Team</h1>
+        <p>Have questions about event rules, team sizes, or campus entry? Reach out to our student coordinators.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col-layout">
+        <div class="card-box">
+          <h2>Send Us a Message</h2>
+          <p class="card-sub">Fill in your details and query below.</p>
+
+          <div id="contact-success" class="form-alert form-alert-success" role="status"></div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="e.g. Riya Verma">
+              <span id="err-contact-name" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="e.g. riya@college.edu">
+              <span id="err-contact-email" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject"
+                placeholder="e.g. Team size for CodeSprint Hackathon">
+              <span id="err-contact-subject" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5"
+                placeholder="Write your question here..."></textarea>
+              <span id="err-contact-message" class="error-text"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+
+        <aside class="card-box">
+          <h2>Organising Committee</h2>
+          <p class="card-sub">ABES Engineering College • Ghaziabad, Uttar Pradesh, India</p>
+
+          <div class="team-list">
+            <div class="team-member">
+              <h3>Ananya Deshmukh</h3>
+              <p>Festival Coordinator • +91 98110 22334</p>
+            </div>
+            <div class="team-member">
+              <h3>Rohan Kulkarni</h3>
+              <p>Technical Events Lead • +91 98220 44556</p>
+            </div>
+            <div class="team-member">
+              <h3>Meera Nair</h3>
+              <p>Cultural &amp; Creative Lead • +91 98330 66778</p>
+            </div>
+          </div>
+
+          <div class="contact-meta">
+            <span><strong>College:</strong> ABES Engineering College</span>
+            <span><strong>Location:</strong> Ghaziabad, Uttar Pradesh, India</span>
+            <span><strong>Festival Dates:</strong> December 25 - 27, 2026</span>
+            <span><strong>Email:</strong> <a href="mailto:abes.campusfest@gmail.com"
+                class="table-link">abes.campusfest@gmail.com</a></span>
+            <span><strong>Helpdesk Hours:</strong> Mon - Sat, 9:30 AM - 5:00 PM</span>
+          </div>
+
+          <div class="contact-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-pill">YouTube
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-pill">X </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CampusFest 2026</h3>
+          <p>The annual student-led festival of ABES Engineering College, Ghaziabad celebrating innovation, music, art,
+            and campus culture (December 25 - 27, 2026).</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label="Instagram link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label="YouTube link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+                </path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+              aria-label="X link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M4 4l16 16"></path>
+                <path d="M20 4L4 20"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="index.html#schedule">Schedule</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Festival Helpdesk</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Organisers</a></li>
+            <li>Email: <a href="mailto:abes.campusfest@gmail.com">abes.campusfest@gmail.com</a></li>
+            <li>ABES Engineering College, Ghaziabad</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CampusFest Student Committee • ABES Engineering College, Ghaziabad</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
