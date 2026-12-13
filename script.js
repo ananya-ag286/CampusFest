@@ -1,6 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
   setupMobileMenu();
   setupActiveNav();
+  setupCountdown();
   setupEventFilters();
   setupScheduleFilters();
   setupRegistrationForm();
@@ -101,6 +102,60 @@ function setupMobileMenu() {
   });
 }
 
+function setupCountdown() {
+  var daysEl = document.getElementById("days");
+  var hoursEl = document.getElementById("hours");
+  var minutesEl = document.getElementById("minutes");
+  var secondsEl = document.getElementById("seconds");
+  var statusEl = document.getElementById("countdown-status");
+
+  if (!daysEl || !hoursEl || !minutesEl || !secondsEl) {
+    return;
+  }
+
+  var festivalStart = new Date("December 25, 2026 09:00:00").getTime();
+  var festivalEnd = new Date("December 27, 2026 21:00:00").getTime();
+
+  function updateTimer() {
+    var now = new Date().getTime();
+
+    if (now >= festivalEnd) {
+      daysEl.textContent = "00";
+      hoursEl.textContent = "00";
+      minutesEl.textContent = "00";
+      secondsEl.textContent = "00";
+      if (statusEl) {
+        statusEl.textContent = "CampusFest 2026 has concluded. Thank you for joining us at ABES Engineering College, Ghaziabad!";
+      }
+      return;
+    }
+
+    if (now >= festivalStart) {
+      daysEl.textContent = "00";
+      hoursEl.textContent = "00";
+      minutesEl.textContent = "00";
+      secondsEl.textContent = "00";
+      if (statusEl) {
+        statusEl.textContent = "CampusFest 2026 is live now! (December 25 - 27, 2026)";
+      }
+      return;
+    }
+
+    var distance = festivalStart - now;
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    daysEl.textContent = days < 10 ? "0" + days : String(days);
+    hoursEl.textContent = hours < 10 ? "0" + hours : String(hours);
+    minutesEl.textContent = minutes < 10 ? "0" + minutes : String(minutes);
+    secondsEl.textContent = seconds < 10 ? "0" + seconds : String(seconds);
+  }
+
+  updateTimer();
+  setInterval(updateTimer, 1000);
+}
 
 function setupEventFilters() {
   var filterButtons = document.querySelectorAll(".event-filter-btn");
