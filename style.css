@@ -373,6 +373,8 @@ a {
 }
 
 .announcement-card {
+  display: flex;
+  flex-direction: column;
   background-color: #ffffff;
   border: 1px solid #e2e6f2;
   border-radius: 10px;
@@ -382,7 +384,7 @@ a {
 
 .announcement-card:hover {
   border-color: #ff6b4a;
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   box-shadow: 0 8px 18px rgba(18, 23, 53, 0.06);
 }
 
@@ -449,6 +451,22 @@ a {
 .announcement-card p {
   color: #545d75;
   font-size: 0.95rem;
+  flex: 1;
+}
+
+.announcement-link {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 12px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #e55637;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.announcement-link:hover {
+  color: #121735;
+  transform: translateX(3px);
 }
 
 .page-banner {
