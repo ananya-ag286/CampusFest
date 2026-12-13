@@ -624,7 +624,7 @@ function setupContactForm() {
     }
 
     if (successBanner) {
-      successBanner.textContent = "Thank you, " + name + "! Your message has been received.";
+      successBanner.textContent = "Form validated for " + name + ". This is a frontend demonstration form and does not send messages to a server or email inbox.";
       successBanner.classList.add("show");
     }
 
